@@ -17,3 +17,14 @@ https://github.com/Roll20/roll20-api-scripts/blob/45ce0284f4af3518f300e6281c1035
 * Intensity
 * Range
 * Delete
+
+## Input file notes
+### Walls
+* p1 & p2 are the door wings
+* x means horizontal, y vertical
+
+### Lights
+
+### Grid
+
+### Points per grid
