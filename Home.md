@@ -8,8 +8,8 @@ https://github.com/Roll20/roll20-api-scripts/blob/45ce0284f4af3518f300e6281c1035
 ### Walls
 * Type
   * 0: Wall
-** 1: Door
-** 2: Window
+  * 1: Door
+  * 2: Window
 * Delete
 
 ### Lights
